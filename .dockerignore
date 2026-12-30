@@ -1,0 +1,8 @@
+.git
+.idea
+**/bin
+**/obj
+**/node_modules
+client/dist
+server/wwwroot
+plan.md
