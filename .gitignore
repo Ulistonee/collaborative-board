@@ -1,0 +1,5 @@
+plan.md
+.idea
+bin/
+obj/
+server/wwwroot/
