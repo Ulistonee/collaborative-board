@@ -9,6 +9,11 @@ builder.Services.AddDbContext<AppDbContext>(o =>
 
 var app = builder.Build();
 
+using (var scope = app.Services.CreateScope())
+{
+    scope.ServiceProvider.GetRequiredService<AppDbContext>().Database.Migrate();
+}
+
 app.UseDefaultFiles();
 app.UseStaticFiles();
 
